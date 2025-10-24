@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-fastag-purple: #6B46C1;
+  --color-fastag-blue: #2563EB;
+  --color-fastag-orange: #F97316;
+  --color-fastag-green: #10B981;
+}
+
+@layer base {
+  body {
+    @apply bg-gray-50;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-gradient-to-r from-[#6B46C1] to-[#2563EB] text-white font-semibold py-3 px-6 rounded-lg hover:shadow-lg transition-all duration-300 transform hover:scale-105;
+  }
+  
+  .btn-secondary {
+    @apply bg-white text-[#6B46C1] border-2 border-[#6B46C1] font-semibold py-3 px-6 rounded-lg hover:bg-[#6B46C1] hover:text-white transition-all duration-300;
+  }
+  
+  .card {
+    @apply bg-white rounded-xl shadow-md p-6 hover:shadow-xl transition-shadow duration-300;
+  }
+  
+  .input-field {
+    @apply w-full px-4 py-3 border-2 border-gray-300 rounded-lg focus:border-[#6B46C1] focus:outline-none transition-colors duration-200;
+  }
+}
